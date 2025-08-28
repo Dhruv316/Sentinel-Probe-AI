@@ -7,11 +7,11 @@ It runs only with proof of authorization, automatically explores routes, crafts 
 
 Web applications are increasingly vulnerable to attacks, and manual penetration testing is:
 
-Time-consuming
+⚫ Time-consuming
 
-Expensive
+⚫ Expensive
 
-Requires deep expertise
+⚫ Requires deep expertise
 
 Hackathon teams and developers need a fast, safe, and intelligent way to test their apps against the OWASP Top 10 vulnerabilities — without risking production systems.
 
@@ -32,13 +32,6 @@ SentinelProbe AI automates security testing while keeping safety, compliance, an
 ✅ Actionable fix plan with code-level guidance
 
 ✅ Compliance-ready evidence & safety score
-
-⚙️ Features
-
-CLI Usage
-
-sentinelprobe --target https://app.local --scope scope.yml
-
 
 Outputs →
 
@@ -72,25 +65,20 @@ Deployment: GitHub Pages / Vercel
 
 🚀 How to Run Locally
 
-Clone the repository
+1) Clone the repository
 
 git clone https://github.com/Dhruv316/Sentinel-Probe-AI.git
 cd Sentinel-Probe-AI
 
 
-Install dependencies
+2) Install dependencies
 
 npm install
 
 
-Run the development server
+3) Run the development server
 
 npm run dev
-
-
-Open in browser:
-
-http://localhost:3000
 
 🎯 Future Scope
 
